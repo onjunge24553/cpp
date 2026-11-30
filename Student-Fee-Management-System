@@ -1,0 +1,48 @@
+#include <iostream>
+#include <string>
+using namespace std;
+class student{
+private:
+    string studentname;
+    string admissionnumber;
+    double feebalance;
+    double payment;
+    double remainingbalance=0;
+public:
+    
+    void inputstudentdata(){
+        cout<<"Enter student's name: ";
+        getline(cin,studentname);
+        cout<<"\nEnter student's Admission number: ";
+        cin>>admissionnumber;
+        cout<<"\nEnter student's feebalance: ";
+        cin>>feebalance;
+        
+        
+    }
+    void makepayment(){
+        cout<<"\nEnter Amount you want to pay: ";
+        cin>>payment;
+        remainingbalance=feebalance-payment;
+
+        
+        
+    }
+    void displaystatus(){
+        cout<<"\n====STUDENT DETAILS====";
+        cout<<"\nStudent's Name= "<<studentname;
+        cout<<"\nAdmission Number="<<admissionnumber;
+        cout<<"\nRemaining Balance= "<<remainingbalance;
+    }
+    
+    
+};
+int main(){
+    student s;
+    s.inputstudentdata();
+    s.makepayment();
+    s.displaystatus();
+    return 0;
+}
+
+
