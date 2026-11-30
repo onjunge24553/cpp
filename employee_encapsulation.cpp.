@@ -1,0 +1,51 @@
+//encaspulation
+#include <iostream>
+#include <string>
+using namespace std;
+class employee{
+private:
+    string employeename;
+    int employeeid;
+    double basicsalary;
+    double netsalary=0;
+public:
+    void setemployeesdetails(){
+        cout<<"Enter Employee's Name: ";
+        getline(cin,employeename);
+        cout<<"Enter Employee ID: ";
+        cin>>employeeid;
+        cout<<"Enter Basic salary: ";
+        cin>>basicsalary;
+    }
+    
+    void calculatesalary(){
+        
+    
+        netsalary=basicsalary+(0.10*basicsalary);
+        
+    }
+    void displayemployeedetails(){
+        
+        
+        cout<<"\n====EMPLOYEE DETAILS====\n";
+        cout<<"Employee name= "<<employeename<<endl;
+        cout<<"Employee ID= "<<employeeid<<endl;
+        cout<<"Basic salary= "<<basicsalary<<endl;
+        cout<<"Net salary="<<netsalary;
+    }
+    
+    
+    
+    
+    
+};
+int main(){
+    
+    employee e;
+    e.setemployeesdetails();
+    e.calculatesalary();
+    e.displayemployeedetails();
+    
+    return 0;
+}
+
